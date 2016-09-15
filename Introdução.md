@@ -19,7 +19,7 @@ requer para seu funcionamento, a seguinte configuração mínima de hardware:
 Linux;
 + um sensor de profundidade Microsoft Kinect 1.0. O software utilizado pela SARndbox
 (Kinect 3D Video Package) é compatível com os três modelos da primeira geração Kinect
-+ (Kinect para a Xbox 1414, 1473 e Kinect para Windows) 2 ;
++ (Kinect para a Xbox 1414, 1473 e Kinect para Windows) (**Nota**: a segunda geração do sensor Kinect não é suportada pela SAR descrita nesse manual) ;
 + um projetor digital de dados com uma interface de vídeo digital, como HDMI, DVI
 ou DisplayPort;
 + uma caixa de areia de forma que seja possível instalar o sensor Kinect e o
