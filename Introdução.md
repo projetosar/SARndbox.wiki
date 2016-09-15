@@ -47,7 +47,7 @@ A caixa utilizada deve ter uma proporção de 4:3, para corresponder tanto ao ca
 
 A recomendação dos desenvolvedores é utilizar uma caixa de 1m x 0.75m, com o sensor Kinect posicionado entre 0.4m e 1m de altura. Nessa posição, a resolução horizontal nominal da câmera é de 1.56mm, e sua efetiva resolução horizontal é alta o suficiente para resolver recursos na ordem de 5mm. Caso seja de interesse aumentar o tamanho da caixa de areia, a altura necessária para posicionar o sensor e o projetor também aumenta.
 
-![Figura 1: Instalação Típica de Projetor e Sensor Kinect Acima da Caixa de Areia](https://github.com/projetosar/images/blob/master/Sandbox.png)
+![Figura 1: Instalação Típica de Projetor e Sensor Kinect Acima da Caixa de Areia](https://github.com/projetosar/images/blob/master/Sandbox.png "sokaokskoakosaok")
 
 ##Areia
 
