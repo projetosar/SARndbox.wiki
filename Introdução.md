@@ -5,6 +5,7 @@ uma caixa de areia que utiliza o sensor do Kinect para gerar interações por me
 Aumentada para a promoção de estudos topográficos. Esse projeto permite que usuários criem
 modelos topográficos em uma superfície e, em tempo real, gera-se um mapa de cores de
 elevação, linhas de contorno topográficas e água simulada.
+
 O objetivo deste documento prover instruções para que pessoas interessadas sejam capazes de
 selecionar o equipamento necessário, instalar, configurar e executar a SARndbox. Todo o
 processo descrito nesse documento é baseado no material disponível no site do projeto 1 , em
