@@ -25,16 +25,12 @@ A Tabela 1 apresenta algumas das opções existentes, como utilizá-la e os valo
 
 | Opção   | Descrição     | Valor Padrão  |Parâmetros|
 | -------:|:-------------:| -------------:|-------------:|
-| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |
+| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         ||
 | -c      | Elege o local da câmera Kinect de acordo com índice fornecido (0: primeira câmera no barramento USB)   |  0  |<Índice da câmera> |
-| -slf    |Carrega o arquivo de acordo com o nome fornecido     |BoxLayout.txt        |  <Nome do arquivo Layout da
-SARndbox> |
-| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |
-| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |
-| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |
-| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |
-| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |
-| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |
-| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |
-| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |
-| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |
+| -slf    |Carrega o arquivo de acordo com o nome fornecido     |BoxLayout.txt        |  <Nome do arquivo Layout da SARndbox> |
+| -er     |Define a variação da elevação da superfície da areia em relação a área plana, em centímetros|Mapeamento de cores por elevação         |
+| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         |         |
+| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         ||
+| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         ||
+| -h      | Exibe uma mensagem de ajuda listando os comandos SARndbox disponíveis. |         ||
+
