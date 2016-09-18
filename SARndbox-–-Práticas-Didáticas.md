@@ -20,7 +20,7 @@ mais acidentados e montanhosos, silhuetas de planaltos e verdadeiras montanhas, 
 contra o céu. Próximo ao mar, terras e águas se alternam através das mais variadas combinações. Ora aparecem
 pontas e promontórios, a frente dos quais se prolongam ilhas e ilhotas, ora aparecem enseadas e baias dos mais
 variados tipos e dimensões, em cujos fundos estendem-se concavidades de praias.”*
-(AB’SÁBER, A. N. Formas de relevo: Texto básico. São Paulo, FUNBEC/Edart, 80p., 1975. p.2)
+**(AB’SÁBER, A. N. Formas de relevo: Texto básico. São Paulo, FUNBEC/Edart, 80p., 1975. p.2)**
 
 O Relevo é compreendido como o resultado de forças diferentes, sintetizadas pelas atividades tectônicas, estruturais e climáticas ocorridas ao longo do tempo geológico. Compreender as formas de relevo envolve considerar a relação entre a estrutura e o formato, no intuito de associar de forma direta o trabalho dinâmico presente nas formações (CASSETI, 2005). 
 
@@ -55,7 +55,7 @@ ROSSATO, M. S.; et al. Terra: feições ilustradas. 3. ed. Porto Alegre: UFRGS, 
 ##Bacia Hidrográfica
 
 *“A esse tempo, muito possivelmente, a bacia hidrográfica do médio São Francisco alimentava cursos antigos da hidrografia amazônica ou nordestina.”*
-(AB’SÁBER, A. N. Regiões de circundesnudação pós-cretácea, no Planalto Brasileiro. Boletim Paulista de Geografia, São Paulo, 1:1-21, 1949. p.76)
+**(AB’SÁBER, A. N. Regiões de circundesnudação pós-cretácea, no Planalto Brasileiro. Boletim Paulista de Geografia, São Paulo, 1:1-21, 1949. p.76)**
 
 **Bacia hidrográfica** é toda a área que contribui por gravidade para os rios até chegar a seção que define a bacia. Para cada seção de um rio existirá uma bacia hidrográfica. Esta área é definida pela topografia da superfície. As características principais da bacia hidrográfica são a área de drenagem, o comprimento do rio principal, declividade do rio e a declividade da bacia (TUCCI et al., 2006).
 
@@ -91,7 +91,7 @@ MINISTÉRIO DO MEIO AMBIENTE. Avaliação ambiental integrada de bacia hidrográ
 ##Classificação do Relevo
 
 “O observador mais prevenido, que se esforça para entender um pouco melhor as formas de relevo que o envolvem, tem que saber de antemão que está vendo apenas minúsculas partes de um todo, ou mesmo elementos ou componentes quase isolados de alguns conjuntos”
-(AB’SÁBER, A. N. Formas de relevo: Texto básico. São Paulo, FUNBEC/Edart, 80p. 1975. p.2)
+**(AB’SÁBER, A. N. Formas de relevo: Texto básico. São Paulo, FUNBEC/Edart, 80p. 1975. p.2)**
 
 **Classificar** o relevo é uma tentativa de sistematizar a realidade. Para tanto, torna-se necessário a sobreposição de dados, mapas, cartas em diferentes escalas, informações e observações. As classificações podem ainda ser mutáveis, pois devem acompanhar as nuances e modificações da mesma realidade (AB’SÁBER, 1960). Uma das classificações utilizadas envolve a relação entre classes de relevo com classes de declividade.
 
@@ -119,4 +119,76 @@ Fonte: Embrapa (2006).
 
 Para o cálculo de declividade, seguir a fórmula:
 
+![](https://github.com/projetosar/images/blob/master/formula_declividade.png)
 
+Onde,
+
+D - Declividade em porcentagem (%)
+
+l - Comprimento da vertente
+
+h - Amplitude (diferença entre as cotas altimétricas do topo até o sopé)
+
+É preciso considerar que na areia, a medida da vertente estará em centímetros, sendo necessário converter para metros, considerando a escala, uma vez que a altitude está em metros. Para isso, fazer o cálculo de Distância Real (D) antes de fazer o cálculo de Declividade, seguindo a fórmula:
+
+![](https://github.com/projetosar/images/blob/master/formula_declividade2.png)
+
+Onde,
+
+E – Escala em centímetros
+
+D – Distancia real (em metros ou km)
+
+d – Distancia no mapa em centímetros
+
+Para outros cálculos, se necessário:
+
+Escala: E = d/D
+
+Distância gráfica: d = D/E
+
+Após o cálculo para conhecer a Distância Real, deve ser feito o cálculo de Declividade. A equidistância disponível é de 100 metros (mas pode ser adaptada). A escala disponível é de 1:10.000 (mas pode ser adaptada).
+
+###Bibliografias relacionadas aos Temas
+BRASIL. Lei n°. 12.651, de 25 de maio de 2012. Dispõe sobre a proteção da vegetação nativa; altera as Leis n os 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; revoga as Leis n os 4.771, de 15 de setembro de 1965, e 7.754, de 14 de abril de 1989, e a Medida Provisória n o 2.166-67, de 24 de
+agosto de 2001; e dá outras providências. Diário Oficial da República Federativa do Brasil. Brasília, 2012. Disponível no site: http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm
+
+SCHÄFFER, W. B. et al. Áreas de Preservação Permanente e Unidades de Conservação & Áreas de Risco. O que uma coisa tem a ver com a outra? Relatório de Inspeção da área atingida pela tragédia das chuvas na Região Serrana do Rio de Janeiro. Brasília: MMA, 2011. 96p. (Série Biodiversidade, 41). Disponível em: http://www.mma.gov.br/estruturas/202/_publicacao/202_publicacao01082011112029.pdf
+
+##Rios e Código Florestal
+
+*“...em ambas as planícies, vão se processar, dentro em breve, grandes obras de urbanização, representadas pela formação de novos bairros, construção de avenidas marginais, novos traçados ferroviários e, sobretudo, uma verdadeira revolução para a circulação interna da metrópole paulista”*
+**(AB’SÁBER, A. N. Geomorfologia do sítio urbano de São Paulo. Boletim da Faculdade de Filosofia, Ciências e Letras da
+Universidade de São Paulo, n. 219, Geografia n. 12. São Paulo, 1956. p.77)**
+
+**Os Rios** e suas planícies e margens se caracterizam por formas de relevo que apresentam especificidades que necessitam ser consideradas quando da ocupação humana, devido à dinâmica fluvial. Os dois Códigos Florestais brasileiros (1965 e 2012) estabelecem restrições para o uso das margens dos rios, porém o de 2012 alterou os limites para medir a Área de Preservação Permanente - APP, que passou a considerar o leito regular e não mais, o nível mais alto do curso d’água. Esta situação levou a diminuição da área destinada a vegetação, o que, dependendo da dinâmica fluvial, não é suficiente para evitar enchentes e/ou situações diversas. Além disso, o espaço que deveria ser APP num cenário do antigo Código poderá ser ocupado, criando assim, áreas de risco.
+
+###Aplicação: Reproduzindo leitos de rios
+
+###O que fazer
+
+Construir na areia um rio com os diferentes tipos de leito e aplicar os dispositivos dos Códigos Florestais (antigo e o novo), demonstrando as diferenças entre os dois no que se refere a forma de delimitar as Áreas de Preservação Permanente nas margens dos rios.
+
+###Temas envolvidos
+
+Os temas desta aplicação envolvem bacia hidrográfica, tipo de rio e de canal, perfil longitudinal e transversal, leis ambientais, terraços fluviais, planície fluvial e aluvial, cheias e enchentes.
+
+###Sugestões de aplicação
+
+Reproduzir os leitos fluviais de um rio conforme a Figura 15 e trabalhar a relação entre os dois códigos florestais, conforme comparação apresentada no Quadro 1, discutindo as implicações destas mudanças.
+
+![Figura 19:Figura Representativa dos Tipos de Leito](https://github.com/projetosar/images/blob/master/tipos_de_leito.gif "Figura 19:Figura Representativa dos Tipos de Leito")
+
+![Quadro 1 – Comparação entre os dois Códigos Florestais](https://github.com/projetosar/images/blob/master/quadro1.png "Quadro 1 – Comparação entre os dois Códigos Florestais")
+
+###Bibliografias relacionadas aos Temas
+
+BRASIL. Lei n°. 12.651, de 25 de maio de 2012. Dispõe sobre a proteção da vegetação nativa; altera as Leis n os 6.938, de 31 de agosto de 1981, 9.393, de 19 de dezembro de 1996, e 11.428, de 22 de dezembro de 2006; revoga as Leis n os 4.771, de 15 de setembro 37de 1965, e 7.754, de 14 de abril de 1989, e a Medida Provisória n o 2.166-67, de 24 de
+agosto de 2001; e dá outras providências. Diário Oficial da República Federativa do Brasil. Brasília, 2012. Disponível em: http://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm
+
+ANTUNES, P. B. Novo Código Florestal (Lei no 12.651, de 25 de maio de 2012). Disponível em: http://www.abceonline.com.br/XVIIIsimposiojuridico/palestras/06-Paulo_de_Bessa_Antunes.pdf
+
+
+SARndbox UTFPR: Projeto de Recursos Educacionais abertos - Elaboração de Material de Apoio Didático Utilizando Dispositivo de Baixo Custo para Interfaces Naturais. Apoio UTFPR-CM; DIRGRAD; DIREC; DIRPPG, disponível em:
+
+https://github.com/projetosar/SARndbox/blob/master/manualSarndboxUTFPRCM.pdf
