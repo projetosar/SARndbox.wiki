@@ -73,6 +73,7 @@ Se a janela não aparecer, significa que ocorreu algum erro na instalação. Os 
 + a placa de vídeo não é adequada;
 + existe dependência de alguma biblioteca, ou seja, é preciso instalar alguma biblioteca exigida pelo Vrui;
 + o *driver* da placa de vídeo foi instalado, porém o computador não foi reiniciado.
++ o computador não está conectado à internet
 
 Se não ocorrer nenhum erro, ou seja, a janela contendo o globo terrestre apareceu, então essa janela pode ser fechada e, novamente no terminal, os seguintes comandos devem ser digitados,para que seja instalado o software que faz a comunicação com o sensor Kinect:
 
