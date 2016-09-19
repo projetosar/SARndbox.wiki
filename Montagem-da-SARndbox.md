@@ -142,7 +142,5 @@ vermelha cruza no centro do alvo.
 
 Como material de apoio para esse processo, recomenda-se assistir ao [vídeo](www.youtube.com/watch?v=EW2PtRsQQr) dos desenvolvedores, a partir do instante 10m10s até o final.
 
-testeste
-
 
 
